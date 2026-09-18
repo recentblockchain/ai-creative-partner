@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	  Recommended by llama.rn for loading multi-gigabyte GGUF models on iOS
+	  (see node_modules/llama.rn README, "iOS" system requirements).
+	  This file is NOT yet linked to the Xcode target — Xcode must be used to
+	  add it under Signing & Capabilities (Increased Memory Limit, Extended
+	  Virtual Addressing), which will wire it into the target's build
+	  settings (CODE_SIGN_ENTITLEMENTS) and project.pbxproj automatically.
+	  See docs/RELEASE_IOS.md.
+	-->
+	<key>com.apple.developer.kernel.increased-memory-limit</key>
+	<true/>
+	<key>com.apple.developer.kernel.extended-virtual-addressing</key>
+	<true/>
+</dict>
+</plist>
